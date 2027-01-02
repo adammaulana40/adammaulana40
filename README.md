@@ -1,6 +1,6 @@
-### Welcome to adammaulana40's corner of GitHub 👋
+### Welcome to Adam Maulana's corner of GitHub 👋
 
-Data, APIs, and the glue that holds them together — still learning in public. Based in Cimahi.
+Data, APIs, and the glue that holds them together — still learning in public. Based in Cimahi, Indonesia.
 
 <table>
   <tr>
@@ -13,10 +13,10 @@ Data, APIs, and the glue that holds them together — still learning in public. 
         <li>🛠️ Tinkering with web performance and accessible interfaces</li>
       </ul>
       <p>
-        <img src="https://img.shields.io/badge/Ruby-6d28d9?style=for-the-badge&logo=ruby&logoColor=white" alt="Ruby" />
-        <img src="https://img.shields.io/badge/Rails-6d28d9?style=for-the-badge&logo=rubyonrails&logoColor=white" alt="Rails" />
-        <img src="https://img.shields.io/badge/Sidekiq-6d28d9?style=for-the-badge&logo=sidekiq&logoColor=white" alt="Sidekiq" />
-        <img src="https://img.shields.io/badge/Hotwire-6d28d9?style=for-the-badge&logo=hotwire&logoColor=white" alt="Hotwire" />
+        <img src="https://img.shields.io/badge/Ruby-e1c04c?style=for-the-badge&logo=ruby&logoColor=white" alt="Ruby" />
+        <img src="https://img.shields.io/badge/Rails-e1c04c?style=for-the-badge&logo=rubyonrails&logoColor=white" alt="Rails" />
+        <img src="https://img.shields.io/badge/Sidekiq-e1c04c?style=for-the-badge&logo=sidekiq&logoColor=white" alt="Sidekiq" />
+        <img src="https://img.shields.io/badge/Hotwire-e1c04c?style=for-the-badge&logo=hotwire&logoColor=white" alt="Hotwire" />
       </p>
     </td>
     <td width="45%" valign="top">
@@ -28,15 +28,15 @@ Data, APIs, and the glue that holds them together — still learning in public. 
 
 **Currently**
 
-- 📦 shipping a tiny release
-- 🐛 bisecting a regression
-- ☕ second cup, still the first bug
+- 🍜 hunting for the best noodles nearby
+- 📚 reading source instead of docs
+- 📮 answering the easy issues first
 
 ---
 
 <p align="left">
   <img src="https://img.shields.io/github/followers/adammaulana40?label=Followers&style=social" alt="Followers" />
-  <a href="https://github.com/adammaulana40"><img src="https://img.shields.io/badge/GitHub-@adammaulana40-6d28d9?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://github.com/adammaulana40"><img src="https://img.shields.io/badge/GitHub-@adammaulana40-e1c04c?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
-<sub>Everything here is a work in progress, including me.</sub>
+<sub>Glad you stopped by — drop a star if a repo helped you out.</sub>
